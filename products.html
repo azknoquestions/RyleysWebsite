@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Bare Face Beauty</title>
+    <meta name="description" content="Shop carefully curated skincare, lash and brow care products to keep you glowing in between appointments.">
+    <meta name="keywords" content="skincare products, lash care, brow care, beauty products, online shopping">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Products - Bare Face Beauty">
+    <meta property="og:description" content="Shop carefully curated skincare, lash and brow care products.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://barefacebeauty.com/products">
+    <meta property="og:image" content="https://barefacebeauty.com/assets/products-og.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stripe -->
+    <script src="https://js.stripe.com/v3/"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-spa"></i>
+                <span>Bare Face Beauty</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">About & Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="products.html" class="nav-link active">Products</a>
+                </li>
+                <li class="nav-item">
+                    <a href="training.html" class="nav-link">Training</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#contact" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#booking" class="nav-link cta-button">Book Now</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Products Hero -->
+    <section class="products-hero">
+        <div class="container">
+            <div class="products-hero-content">
+                <h1 class="products-hero-title">Curated Beauty Products</h1>
+                <p class="products-hero-subtitle">
+                    Keep glowing between appointments with our carefully selected skincare, lash and brow care products.
+                </p>
+                <div class="cart-summary" id="cart-summary">
+                    <button class="cart-toggle" id="cart-toggle">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count" id="cart-count">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Categories -->
+    <section class="product-categories">
+        <div class="container">
+            <div class="category-filters">
+                <button class="category-btn active" data-category="all">All Products</button>
+                <button class="category-btn" data-category="skincare">Skincare</button>
+                <button class="category-btn" data-category="lash-care">Lash Care</button>
+                <button class="category-btn" data-category="brow-care">Brow Care</button>
+                <button class="category-btn" data-category="tools">Tools & Accessories</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Shopping Cart</h3>
+            <button class="cart-close" id="cart-close">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be populated by JavaScript -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-totals">
+                <div class="subtotal">
+                    <span>Subtotal:</span>
+                    <span id="cart-subtotal">$0.00</span>
+                </div>
+                <div class="tax">
+                    <span>Sales Tax:</span>
+                    <span id="cart-tax">$0.00</span>
+                </div>
+                <div class="total">
+                    <span>Total:</span>
+                    <span id="cart-total">$0.00</span>
+                </div>
+            </div>
+            <button class="checkout-btn" id="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="checkout-modal" id="checkout-modal">
+        <div class="checkout-content">
+            <div class="checkout-header">
+                <h2>Checkout</h2>
+                <button class="checkout-close" id="checkout-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form class="checkout-form" id="checkout-form">
+                <div class="checkout-section">
+                    <h3>Shipping Information</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="checkout-first-name">First Name</label>
+                            <input type="text" id="checkout-first-name" name="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="checkout-last-name">Last Name</label>
+                            <input type="text" id="checkout-last-name" name="lastName" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="checkout-email">Email Address</label>
+                        <input type="email" id="checkout-email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="checkout-phone">Phone Number</label>
+                        <input type="tel" id="checkout-phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="checkout-address">Street Address</label>
+                        <input type="text" id="checkout-address" name="address" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="checkout-city">City</label>
+                            <input type="text" id="checkout-city" name="city" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="checkout-state">State</label>
+                            <select id="checkout-state" name="state" required>
+                                <option value="">Select State</option>
+                                <option value="CA">California</option>
+                                <option value="NY">New York</option>
+                                <option value="TX">Texas</option>
+                                <option value="FL">Florida</option>
+                                <!-- Add more states as needed -->
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="checkout-zip">ZIP Code</label>
+                            <input type="text" id="checkout-zip" name="zip" required>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="checkout-section">
+                    <h3>Order Summary</h3>
+                    <div class="checkout-items" id="checkout-items">
+                        <!-- Order items will be populated by JavaScript -->
+                    </div>
+                    <div class="checkout-totals">
+                        <div class="checkout-subtotal">
+                            <span>Subtotal:</span>
+                            <span id="checkout-subtotal">$0.00</span>
+                        </div>
+                        <div class="checkout-tax">
+                            <span>Sales Tax:</span>
+                            <span id="checkout-tax">$0.00</span>
+                        </div>
+                        <div class="checkout-shipping">
+                            <span>Shipping:</span>
+                            <span id="checkout-shipping">$5.99</span>
+                        </div>
+                        <div class="checkout-total">
+                            <span>Total:</span>
+                            <span id="checkout-total">$0.00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="checkout-section">
+                    <h3>Payment Information</h3>
+                    <div class="payment-methods">
+                        <div class="payment-method active" data-method="stripe">
+                            <i class="fab fa-cc-stripe"></i>
+                            <span>Credit/Debit Card</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Stripe Elements will be inserted here -->
+                    <div id="card-element" class="stripe-element">
+                        <!-- Stripe Elements will create form elements here -->
+                    </div>
+                    
+                    <!-- Display any payment errors -->
+                    <div id="card-errors" role="alert" class="payment-errors"></div>
+                </div>
+
+                <div class="checkout-section">
+                    <div class="terms-checkbox">
+                        <input type="checkbox" id="terms-agreement" name="termsAgreement" required>
+                        <label for="terms-agreement">
+                            I have read and agree to the <a href="#terms-conditions" class="terms-link">Terms and Conditions</a>
+                        </label>
+                    </div>
+                </div>
+
+                <button type="submit" class="place-order-btn" id="submit-payment">
+                    <span class="btn-text">Complete Purchase</span>
+                    <span class="btn-spinner" style="display: none;">
+                        <i class="fas fa-spinner fa-spin"></i>
+                    </span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Terms and Conditions Section -->
+    <section id="terms-conditions" class="terms-conditions">
+        <div class="container">
+            <div class="terms-content">
+                <h2>Terms and Conditions</h2>
+                
+                <div class="terms-section">
+                    <h3>1. Product Information</h3>
+                    <p>All product descriptions, ingredients, and pricing are accurate to the best of our knowledge. We reserve the right to correct any errors and update product information without prior notice.</p>
+                </div>
+
+                <div class="terms-section">
+                    <h3>2. Orders and Payment</h3>
+                    <p>All orders are subject to acceptance and product availability. Payment is required at the time of order. We accept major credit cards and PayPal.</p>
+                </div>
+
+                <div class="terms-section">
+                    <h3>3. Shipping and Delivery</h3>
+                    <p>We ship within the United States only. Standard shipping takes 3-7 business days. Expedited shipping options are available at checkout. Shipping costs are calculated based on weight and destination.</p>
+                </div>
+
+                <div class="terms-section">
+                    <h3>4. Returns and Exchanges</h3>
+                    <p>We accept returns within 30 days of purchase for unopened products in original packaging. Opened skincare products cannot be returned for hygiene reasons. Return shipping costs are the responsibility of the customer unless the item was damaged or defective.</p>
+                </div>
+
+                <div class="terms-section">
+                    <h3>5. Product Usage and Safety</h3>
+                    <p>Please read all ingredient lists carefully. Perform a patch test before using any new skincare product. Discontinue use if irritation occurs. Consult with a healthcare professional if you have specific skin concerns or allergies.</p>
+                </div>
+
+                <div class="terms-section">
+                    <h3>6. Privacy Policy</h3>
+                    <p>We are committed to protecting your privacy. Personal information collected during checkout is used solely for order processing and customer service. We do not share your information with third parties without your consent.</p>
+                </div>
+
+                <div class="terms-section">
+                    <h3>7. Limitation of Liability</h3>
+                    <p>Bare Face Beauty is not liable for any adverse reactions to products. Individual results may vary. Our liability is limited to the purchase price of the product.</p>
+                </div>
+
+                <div class="terms-section">
+                    <h3>8. Contact Information</h3>
+                    <p>For questions about these terms or your order, please contact us at hello@barefacebeauty.com or call (555) 123-SKIN.</p>
+                </div>
+
+                <div class="terms-updated">
+                    <p><em>Last updated: December 2024</em></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-spa"></i>
+                        <span>Bare Face Beauty</span>
+                    </div>
+                    <p class="footer-description">
+                        Personalized facials, lash lifts, brow laminations and waxing. Rooted in expert care, bringing you REAL results.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" aria-label="Facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" aria-label="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="#" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="index.html#services">Personalized Facials</a></li>
+                        <li><a href="index.html#services">Lash Lifts</a></li>
+                        <li><a href="index.html#services">Brow Lamination</a></li>
+                        <li><a href="index.html#services">Professional Waxing</a></li>
+                        <li><a href="products.html">Skincare Products</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Information</h4>
+                    <ul>
+                        <li><a href="index.html#about">About Me</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="training.html">Training</a></li>
+                        <li><a href="index.html#faq">FAQ</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Wellness Way, Spa District, CA 90210</p>
+                        <p><i class="fas fa-phone"></i> (555) 123-SKIN</p>
+                        <p><i class="fas fa-envelope"></i> hello@barefacebeauty.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>&copy; 2024 Bare Face Beauty. All rights reserved.</p>
+                    <div class="legal-links">
+                        <a href="#terms-conditions">Terms and Conditions</a>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Cancellation Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script src="products.js"></script>
+</body>
+</html>
+

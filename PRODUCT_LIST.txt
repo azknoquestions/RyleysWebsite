@@ -1,0 +1,67 @@
+🏷️  BARE FACE BEAUTY - COMPLETE PRODUCT LIST
+===========================================
+
+EXACT FILENAMES NEEDED (27 products):
+
+GLYMED+ SKINCARE PRODUCTS:
+==========================
+1.  glymed-vitamin-e-cream.jpeg          → Glymed+ Vitamin E Cream (blue pump bottle)
+2.  glymed-peptide-cream-box.jpeg        → Glymed+ Peptide Cream (white box)
+3.  glymed-skin-recovery-mist.jpeg       → Glymed+ Skin Recovery Mist (blue spray bottle)
+4.  glymed-idyllic-cleanser.jpeg         → Glymed+ Elite Idyllic Cleanser (clear bottle, purple label)
+5.  glymed-vitamin-c-cleanser.jpeg       → Glymed+ Vitamin C Cleanser
+6.  glymed-vitamin-c-cream.jpeg          → Glymed+ Vitamin C Cream
+7.  glymed-mega-cream-cleanser.jpeg      → Glymed+ Mega Cream Cleanser
+8.  glymed-foaming-cleanser.jpeg         → Glymed+ Foaming Cleanser
+9.  glymed-peptide-micro-scrub.jpeg      → Glymed+ Peptide Micro Scrub (purple tube)
+10. glymed-cbd-eye-cream.jpeg            → Glymed+ CBD Eye Cream
+11. glymed-revitalizing-essence.jpeg     → Glymed+ Revitalizing Essence
+12. glymed-cell-protection-balm.jpeg     → Glymed+ Cell Protection Balm
+13. glymed-cbd-skin-mist.jpeg            → Glymed+ CBD Skin Mist
+14. glymed-diamond-bright-illuminator.jpeg → Glymed+ Diamond Bright Illuminator
+15. glymed-peptide-firming-cleanser.jpeg → Glymed+ Peptide Firming Cleanser
+16. glymed-bio-renewal-serum.jpeg        → Glymed+ Bio Renewal Serum
+17. glymed-daily-skin-clarifier.jpeg     → Glymed+ Daily Skin Clarifier
+18. glymed-hydrating-lip-balm.jpeg       → Glymed+ Hydrating Lip Balm
+19. glymed-refining-body-scrub.jpeg      → Glymed+ Refining Body Scrub
+20. glymed-comfort-cream.jpeg            → Glymed+ Comfort Cream
+
+OTHER BRAND PRODUCTS:
+====================
+21. siv-biome-balancing-serum.jpeg       → SIV Biome Balancing Serum
+22. bioelements-raydefense-spf30.jpeg    → BioElements RayDefense SPF 30
+23. seau-prima-face-mist.jpeg            → Seau Prima Face Mist
+24. clean-skin-club-towels.jpeg          → Clean Skin Club Towels
+25. beautiful-brows-lashes-duo.jpeg      → Beautiful Brows & Lashes Duo kit
+
+PERSONAL/BUSINESS IMAGES:
+========================
+26. ryley-photo-1.jpeg                   → Ryley's professional photo #1 (main about page)
+27. training-flyer.jpeg                  → Training certification flyer
+
+TOTAL: 27 PRODUCTS
+
+SAVE LOCATION: /Users/zak/Ryley's Website/assets/products/
+
+IMPORTANT: All images must be in .jpeg format!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

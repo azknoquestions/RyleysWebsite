@@ -1,0 +1,106 @@
+🖼️ BARE FACE BEAUTY - REQUIRED PRODUCT IMAGES
+
+Save these images in: /Users/zak/Ryley's Website/assets/products/
+
+EXACT FILENAMES NEEDED:
+=======================
+
+1. glymed-vitamin-e-cream.jpeg
+   → Blue Glymed+ Vitamin E Cream bottle (pump version)
+
+2. glymed-peptide-cream-box.jpeg
+   → White Glymed+ Peptide Cream box
+
+3. glymed-skin-recovery-mist.jpeg
+   → Blue Glymed+ Skin Recovery Mist bottle
+
+4. glymed-idyllic-cleanser.jpg
+   → Clear bottle with purple Elite Idyllic Cleanser label
+
+5. glymed-vitamin-c-cleanser.jpg
+   → Blue Glymed+ Vitamin C Cleanser bottle
+
+6. glymed-vitamin-c-cream.jpg
+   → Blue tube Glymed+ Vitamin C Cream
+
+7. siv-biome-balancing-serum.jpg
+   → Silver SIV Biome Balancing Serum bottle
+
+8. beautiful-brows-lashes-duo.jpg
+   → White/black Beautiful Brows & Lashes Duo Tonic box
+
+9. glymed-mega-cream-cleanser.jpg
+   → Blue Glymed+ Mega Cream Cleanser bottle
+
+10. glymed-foaming-cleanser.jpg
+    → Purple Elite Foaming Cleanser bottle
+
+11. glymed-peptide-micro-scrub.jpg
+    → Purple Elite Peptide Micro Scrub tube
+
+12. glymed-cbd-eye-cream.jpg
+    → Blue CBD Regenerative Eye Cream tube
+
+13. glymed-revitalizing-essence.jpg
+    → Clear Elite Revitalizing Essence with NAD+ bottle
+
+14. glymed-cell-protection-balm.jpg
+    → Blue Cell Protection Balm tube
+
+15. glymed-cbd-skin-mist.jpg
+    → Blue CBD Skin Mist bottle
+
+16. glymed-diamond-bright-illuminator.jpg
+    → Blue Diamond Bright Skin Illuminator bottle
+
+17. bioelements-raydefense-spf30.jpg
+    → White Bioelements Raydefense SPF 30 tube
+
+18. glymed-peptide-firming-cleanser.jpg
+    → Purple Elite Peptide Firming Cleanser bottle
+
+19. glymed-bio-renewal-serum.jpg
+    → Purple Elite Bio Renewal Serum bottle
+
+20. seau-prima-face-mist.jpg
+    → Black S'eau Prima Foundational Face Mist bottle
+
+21. glymed-daily-skin-clarifier.jpg
+    → Blue Daily Skin Clarifier bottle
+
+22. glymed-hydrating-lip-balm.jpg
+    → Blue Hydrating Lip Balm tube
+
+23. glymed-refining-body-scrub.jpg
+    → White Refining Body Scrub bottle
+
+24. glymed-comfort-cream.jpg
+    → Blue Comfort Cream with Aloe Vera tube
+
+25. clean-skin-club-towels.jpg
+    → White Clean Skin Club Clean Towels XL box
+
+PERSONAL IMAGES:
+===============
+
+26. ryley-photo-1.jpg
+    → Your professional headshot for About section
+
+27. training-flyer.jpg
+    → 1:1 Training with Bare Face Beauty flyer
+
+INSTRUCTIONS:
+============
+
+1. Take each of your original product photos
+2. Save/rename them with the EXACT filenames above
+3. Place them in: /Users/zak/Ryley's Website/assets/products/
+4. Check results at: http://localhost:8001/check-images.html
+5. View final website at: http://localhost:8001/products.html
+
+TIPS:
+====
+- Use JPG format for all images
+- Keep image quality high (at least 800x800 pixels)
+- Make sure filenames match EXACTLY (including hyphens and extensions)
+- No spaces in filenames!
